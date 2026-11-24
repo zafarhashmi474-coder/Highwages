@@ -869,7 +869,7 @@ button {
 
 /* LEFT BIG CURVE */
 
-.shape-left {
+/* .shape-left {
     width: 680px;
     height: 680px;
     border-radius: 50%;
@@ -888,29 +888,29 @@ button {
     background: transparent;
     left: 270px;
     top: 210px;
-}
+} */
 
 /* BOTTOM SHAPE */
 
-.shape-bottom {
+/* .shape-bottom {
     width: 600px;
     height: 200px;
     border-radius: 50% 50% 0 0;
     left: 28%;
     bottom: -155px;
     transform: rotate(8deg);
-}
+} */
 
 /* RIGHT SHAPE */
 
-.shape-right {
+/* .shape-right {
     width: 650px;
     height: 210px;
     border-radius: 50% 50% 0 0;
     right: 8%;
     bottom: -155px;
     transform: rotate(-5deg);
-}
+} */
 
 /* =========================================
    HERO CONTENT
@@ -935,7 +935,7 @@ button {
     max-width: 1500px;
     margin: 0 auto;
     animation: heroReveal 1.2s ease both;
-    color: #f38437; 
+    color: #f9bba6; 
 }
 
 .star {
@@ -994,7 +994,7 @@ button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #f38437;
+    background: #f9bba6;
     color: var(--dark-green);
     padding: 23px 39px;
     border-radius: 15px;
@@ -1038,7 +1038,7 @@ button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: #f38437;
+    color: #f9bba6;
     font-size: 18px;
     font-weight: 800;
     text-decoration: none;
@@ -1055,7 +1055,7 @@ button {
     left: 15px;
     right: 15px;
     height: 2px;
-    background-color: #f38437;
+    background-color: #f9bba6;
     transition: background-color 0.3s ease;
 }
 
@@ -1069,7 +1069,7 @@ button {
     width: 250%;
     height: 250%;
     border-radius: 50%;
-    background-color: #f38437;
+    background-color: #f9bba6;
     transition: transform 0.5s ease-in-out;
     z-index: -1;
 }
