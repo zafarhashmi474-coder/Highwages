@@ -1192,7 +1192,7 @@ button {
         font-size: clamp(42px, 12vw, 65px);
         letter-spacing: -2px;
         line-height: 1.05;
-        color: #f38437; /* Yellow color */
+        color: #f9bba6; /* Yellow color */
         text-align: center;
     }
 
@@ -1224,11 +1224,11 @@ button {
     /* Underline Text Button */
     .learn-btn {
         font-size: 16px;
-        color: #f38437;
+        color: #f9bba6;
         background: transparent;
         padding: 0 0 4px 0;
         border-radius: 0;
-        border-bottom: 2px solid #f38437;
+        border-bottom: 2px solid #f9bba6;
         width: auto;
     }
 
